@@ -1,0 +1,321 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #222;
+}
+
+/* Navbar */
+header {
+  background: #111;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #8000ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #8000ff;
+}
+
+/* Home */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  flex-wrap: wrap;
+}
+
+.home .content {
+  max-width: 550px;
+}
+
+.home h1 {
+  font-size: 45px;
+  color: #111;
+}
+
+.home h1 span {
+  color: #8000ff;
+}
+
+.home h3 {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.home p {
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-right: 10px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: #8000ff;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #8000ff;
+}
+
+.btn.secondary {
+  border: 2px solid #8000ff;
+  color: #8000ff;
+}
+
+.btn.secondary:hover {
+  background: #8000ff;
+  color: white;
+}
+
+.profile-photo img {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background: #f9f9f9;
+  flex-wrap: wrap;
+}
+
+.about-content {
+  max-width: 550px;
+}
+
+.about h2 span, .about h3 span {
+  color: #8000ff;
+}
+
+.about p {
+  margin-bottom: 10px;
+}
+
+/* Experience */
+.experience {
+  text-align: center;
+  padding: 80px 10%;
+  background: #111;
+  color: white;
+}
+
+.experience h2 span {
+  color: #8000ff;
+}
+
+.exp-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.exp-box {
+  background: #222;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  transition: 0.3s;
+}
+
+.exp-box:hover {
+  background: #8000ff;
+  color: white;
+}
+
+.exp-box i {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+/* Skills */
+.skills {
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.skills h2 span {
+  color: #8000ff;
+}
+
+.skill-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.skill {
+  background: #f5f5f5;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+}
+
+/* Education */
+.education {
+  text-align: center;
+  padding: 80px 10%;
+  background: #f9f9f9;
+}
+
+.education h2 span {
+  color: #8000ff;
+}
+
+.edu-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.edu-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.edu-box i {
+  font-size: 35px;
+  color: #8000ff;
+  margin-bottom: 10px;
+}
+
+/* Contact */
+.contact {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.contact h2 span {
+  color: #8000ff;
+}
+
+form {
+  max-width: 500px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+form button {
+  background: #8000ff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #8000ff;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer .social a {
+  color: white;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+footer .social a:hover {
+  color: #8000ff;
+}
+
+footer p {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home, .about {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile-photo img {
+    width: 250px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

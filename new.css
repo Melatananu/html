@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    background-color: black;
+}
+    
+.navb{
+    display: flex;
+    justify-content: space-around;
+    height: 30px;
+    background-color: black;
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+   padding: 35px 12%;
+   background-color: black;
+   backdrop-filter: blur(10px);
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   z-index: 100;
+}
+.logo{
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    transition: 0.5s ease; 
+}
+.logo:hover{
+    color: #b3460b;
+    text-shadow: 0 0 25px #ac3d01,
+                 0 0 50px #b3460b;
+    transform: scale(1.1);
+}
+span{
+    color:#b3460b ;
+}
+.navb a{
+    font-size: 18px;
+    color: #f9e6ff;
+    font-weight: 500;
+    margin: 0 20px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+.navb a:hover,
+.navb a.active{
+    color: #b3460b;
+    border-bottom: 3px solid #b3460b;
+}
+.contact{
+    padding: 10px 20px;
+    background-color: #f9e6ff;
+    color: black;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.contact:hover{
+    background-color:#b3460b;
+    box-shadow: 0 0 25px #b3460b;
+    color: #f9e6ff;
+}
+.home{
+    width: 100%;
+    min-height: 100vh;
+    background: #f9e6ff;
+    display: flex;
+    align-items: center;
+    gap: 7cm;
+    padding: 30px 12% 0;
+}
+.homec{
+    max-width: 800px;
+}
+.homec h3{
+    font-size: 42px;
+}
+.homec h1{
+    font-size: 62px;
+    line-height: 1.2;
+}
+.homec p{
+    font-size: 18px;
+    margin: 25px 0 30px;
+    display: flex;
+    gap: 2em;
+}
+.bb1{
+    padding: 15px 28px;
+    background-color: black;
+    color: #f9e6ff;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.bb1:hover{
+    background-color: #f9e6ff;
+    color: black;
+    border: 2px solid black; 
+}
+.bb2{
+    padding: 15px 28px;
+    background-color: #b3460b;
+    color: #f9e6ff;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.bb2:hover{
+    background-color: #f9e6ff;
+    color: #b3460b;
+}
+.img img{
+    border-radius: 60%;
+    width: 550px;
+}
+::-webkit-scrollbar{
+    width: 15px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #b3460b;
+}
+::-webkit-scrollbar-track{
+    background-color: black;
+    width: 50px;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12% 8%;
+    gap: 10em;
+    background-color: black;
+}
+.abouti img{
+    position: relative;
+    width: 550px;
+    box-shadow: 0 0 25px #b3460b,
+                0 0 50px #b3460b;
+    border-radius: 60%;
+}
+.aboutc h2{
+    text-align: left;
+    color: #f9e6ff;
+    font-size: 42px; 
+}
+.about h3{
+    font-size: 62px;
+    color: #f9e6ff;
+}
+.aboutc p{
+    color:#f9e6ff;
+    font-size: 20px;
+    margin: 2em 0 3em;
+}
+.contact-form h2{
+    text-align: center;
+    margin-top: 3em;
+    margin-bottom: 1em;
+    font-size: 36px;
+}
+.contact-form form{
+    max-width: 50em;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3em;
+}
+.contact-form form .input-box{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.contact-form form .input-box input,
+.contact-form form textarea{
+    width: 100%;
+    padding: 1.5em;
+    font-size: 18px;
+    color: black;
+    background: rgb(241,241,241);
+    border-radius: .8rem;
+    margin: 1rem 0;
+    resize: none;
+}
+.footer{
+    position: relative;
+bottom: 0;
+    width: 100%;
+    padding: 40Px 0;
+    background-color: #f9e6ff;
+}
+.footer .social{
+    text-align: center;
+    padding-bottom: 25px;
+    color: black;
+}
+.footer .social a{
+    font-size: 24px;
+color: black;
+    border: 2px solid black;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 8px;
+    box-shadow: inset 0 0 10px black,black;
+    transition: 0.3s ease;
+}
+.footer .social a:hover{
+    transform: scale(1.2) translateY(-5px);
+    background-color: black;
+    color: black;
+    box-shadow: 0 0 20px #b3460b, 0 0 40px #b3460b;
+}
+.footer ul{
+    margin-top: 0;
+    padding: 0;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 0;
+    text-align: center;
+}
+.footer ul li a{
+    color: black;
+    border-bottom: 3px solid transparent;
+    transition: o.3s ease;
+}
+.footer ul li a:hover{
+    border-bottom: 3px solid #b3460b;
+}
+.footer ul li{
+    display: inline-block;
+    padding: 0 15px;
+    text-align: center;
+}
+.footer .copy{
+    margin-top: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: black;
+}
+.bb1, .bb2 {
+    padding: 15px 28px;
+    background-color: black;
+    color: #f9e6ff;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+}
+.bb1:hover {
+    background-color: #f9e6ff;
+    color: black;
+    border: 2px solid black; 
+}
+.bb2 {
+    background-color:#b3460b;
+}
+.bb2:hover {
+    background-color: #f9e6ff;
+    color:#b3460b;
+}
+/* Responsive styles for smaller screens */
+@media (max-width: 768px) {
+    .bb1, .bb2 {
+        font-size: 16px;
+        padding: 12px 20px;
+        width: 100%; /* Full-width buttons on smaller screens */
+        margin-bottom: 10px; /* Add spacing between buttons */
+    }
+}
+/* Responsive styles for very small screens */
+@media (max-width: 480px) {
+    .bb1, .bb2 {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
